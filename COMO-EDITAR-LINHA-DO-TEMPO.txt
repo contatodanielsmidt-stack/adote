@@ -1,0 +1,16 @@
+ADOTE — LINHA DO TEMPO DE ESPETÁCULOS
+
+A página espetaculos.html agora apresenta uma linha do tempo de 2026 até 2002.
+
+COMO EDITAR:
+1. Abra espetaculos.html em um editor de texto ou no editor do seu site.
+2. Localize o ano desejado (ex.: 2026).
+3. Troque "Nome do espetáculo" pelo título real.
+4. Edite o parágrafo com sinopse, direção, elenco ou informações da montagem.
+5. Abra o bloco "Ver notícia" no código e substitua o texto/link pelo conteúdo real.
+6. No bloco "Galeria de fotos", substitua cada espaço reservado por uma imagem, usando por exemplo:
+   <img src="nome-da-foto.jpg" alt="Descrição da foto">
+   e coloque o arquivo da foto na mesma pasta do site.
+7. Se houver dois ou mais espetáculos no mesmo ano, copie o bloco inteiro <article class="timeline-entry">...</article> e cole abaixo do mesmo ano, ajustando título e conteúdo.
+
+Os botões "Ver notícia" e "Galeria de fotos" abrem e fecham as respectivas áreas dentro da própria página.

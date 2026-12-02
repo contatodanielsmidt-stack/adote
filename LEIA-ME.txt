@@ -1,0 +1,22 @@
+ADOTE — SITE COM VÁRIAS PÁGINAS
+
+ARQUIVOS PRINCIPAIS
+- index.html: início
+- cursos.html: cursos regulares e ficha de inscrição (único local com inscrição)
+- workshops.html: oficinas e workshops, sem ficha de matrícula
+- portfolio.html: índice do portfólio
+- espetaculos.html: página de espetáculos
+- festivais.html: página de festivais
+- aulas.html: página de aulas
+- historia.html: história e homenagem a Beth Terras
+- equipe.html: direção e professores
+- espaco.html: fotos e endereço
+- depoimentos.html: avaliações e link do Google
+
+IMPORTANTE ANTES DE PUBLICAR
+1. Substituir SEU-LINK-DO-PORTAL-AQUI pelo endereço real do portal do aluno.
+2. Substituir SEUNUMERO nos links WhatsApp pelo número oficial, com código do país e DDD.
+3. Inserir foto da direção no lugar de direcao-adote.jpg, se desejar.
+4. Configurar Netlify Forms no Netlify para receber a ficha de inscrição.
+5. A ficha de inscrição está somente em cursos.html, conforme solicitado.
+6. Os links das galerias e das páginas internas estão interligados.

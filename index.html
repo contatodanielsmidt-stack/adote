@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ADOTE — Escola e Companhia Teatral Ator Domingos Terras. Cursos de teatro em Campo Grande/MS."><title>ADOTE | Escola e Companhia de Teatro</title>
+<style>
+:root{--navy:#1d2038;--coral:#ff4c54;--blue:#087bc5;--yellow:#ffd43b;--white:#fff;--muted:#c7c9d4;--panel:#292c45;--line:#ffffff20}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--navy);color:white;font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}img{max-width:100%}header{position:sticky;top:0;z-index:10;background:#1d2038ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:1200px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{width:145px;max-height:55px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:22px;font-size:14px}.navlinks a:not(.btn):hover{color:var(--yellow)}.btn{display:inline-block;background:var(--coral);color:white;padding:13px 20px;border-radius:999px;font-weight:800;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.blue{background:var(--blue)}.btn.yellow{background:var(--yellow);color:var(--navy)}.mobilemenu{display:none}.wrap{max-width:1200px;margin:auto;padding-left:24px;padding-right:24px}.hero{padding-top:35px;padding-bottom:20px}.slider{min-height:470px;border-radius:28px;overflow:hidden;position:relative;background:linear-gradient(120deg,var(--coral),var(--blue) 65%,var(--yellow));padding:55px;display:flex;align-items:center}.slider:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1d2038ed,#1d203899 68%,#1d203850)}.slidecontent{position:relative;z-index:2;max-width:780px}.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:900;color:var(--yellow)}h1{font-size:clamp(38px,6vw,76px);line-height:1;letter-spacing:-3px;margin:16px 0}h2{font-size:clamp(30px,4vw,48px);letter-spacing:-1.5px;margin:12px 0}h3{font-size:21px}.slider p,.lead{color:#d7d9e4;line-height:1.7;font-size:17px;max-width:750px}.slider p{font-size:20px}.controls{display:flex;gap:9px;margin-top:30px}.dot{width:10px;height:10px;border-radius:10px;background:#ffffff80;border:0;cursor:pointer}.dot.active{width:32px;background:var(--yellow)}.section{padding:75px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px}.card p{color:var(--muted);line-height:1.65}.stat{font-size:44px;font-weight:900;color:var(--blue)}.coral{color:var(--coral)}.band{background:#272a43;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.featureart{min-height:320px;border-radius:26px;background:linear-gradient(140deg,var(--blue),var(--coral));display:flex;align-items:center;justify-content:center;text-align:center;padding:35px;font-size:clamp(35px,4vw,55px);font-weight:900;letter-spacing:-2px}.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.portfolio-card{min-height:230px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(145deg,#343752,#20233c);border-radius:22px;padding:24px;border:1px solid var(--line)}.portfolio-card small{color:var(--yellow);letter-spacing:2px;text-transform:uppercase}.portfolio-card p{color:var(--muted);line-height:1.5}.signup{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}.formbox{background:white;color:var(--navy);padding:32px;border-radius:25px}.formbox label{display:block;font-weight:750;font-size:14px;margin:15px 0 7px}.formbox input,.formbox select,.formbox textarea{width:100%;padding:13px;border:1px solid #d8dae4;border-radius:11px;font:inherit;color:#1d2038}.contract{background:#f2f3f7;padding:17px;border-radius:13px;max-height:210px;overflow:auto;line-height:1.6;font-size:13px;margin:18px 0}.check{display:flex!important;align-items:flex-start;gap:10px;font-weight:normal!important}.check input{width:auto;margin-top:3px}.formbox .btn{width:100%;margin-top:16px}.note{font-size:12px;color:#626574;line-height:1.5}.portalarea{text-align:center;padding:45px 30px;border-radius:26px;background:linear-gradient(120deg,var(--yellow),#ffbd59);color:var(--navy)}.portalarea p{max-width:700px;margin:15px auto 25px;line-height:1.6}.contactgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}.contactcard{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.contactcard p{color:var(--muted)}footer{text-align:center;color:var(--muted);padding:38px 20px;border-top:1px solid var(--line)}.float{position:fixed;right:20px;bottom:20px;z-index:9;background:#25d366;color:white;padding:14px 18px;border-radius:99px;font-weight:bold;box-shadow:0 6px 25px #0005}.placeholder{font-size:12px;color:#7b7d88;margin-top:8px}@media(max-width:850px){.navlinks{gap:12px;font-size:12px}.navlinks .hide{display:none}.logo{width:110px}.slider{padding:32px;min-height:400px}.grid,.portfolio-grid,.contactgrid{grid-template-columns:1fr}.feature,.signup{grid-template-columns:1fr}.section{padding:55px 0}.float{right:12px;bottom:12px}}@media(max-width:550px){.nav{padding:10px 14px}.navlinks a:nth-child(1),.navlinks a:nth-child(2){display:none}.navlinks{gap:8px}.slider{border-radius:20px;padding:25px;min-height:390px}h1{letter-spacing:-1.5px}.formbox{padding:23px}.wrap{padding-left:16px;padding-right:16px}}
+
+.history-photo{width:100%;height:100%;min-height:310px;object-fit:cover;border-radius:24px;border:1px solid #ffffff24;box-shadow:0 18px 45px #0005}
+.beth-section{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:center}
+.beth-photo{width:100%;max-height:610px;object-fit:cover;object-position:center 25%;border-radius:24px;border:5px solid #ffd43b;box-shadow:0 18px 45px #0006}
+.beth-copy{background:#292c45;border:1px solid #ffffff22;border-radius:24px;padding:34px}
+.beth-copy blockquote{margin:22px 0 0;padding-left:18px;border-left:4px solid #ff4c54;color:#ffd43b;font-weight:800;font-size:19px;line-height:1.5}
+.workshop-banner{margin-top:28px;border-radius:22px;padding:30px;background:linear-gradient(115deg,#087bc5,#1d2038 70%);border:1px solid #ffffff22;display:flex;justify-content:space-between;align-items:center;gap:20px}
+@media(max-width:850px){.beth-section{grid-template-columns:1fr}.beth-photo{max-height:520px;object-position:center 20%}.workshop-banner{display:block}}
+
+.team-lead{display:grid;grid-template-columns:270px 1fr;gap:30px;align-items:center;background:linear-gradient(115deg,#292c45,#22253d);border:1px solid #ffffff26;border-radius:26px;padding:26px;margin-top:28px}
+.team-lead img{width:100%;height:300px;object-fit:cover;object-position:center 24%;border-radius:18px;border:3px solid #ffd43b}
+.team-role{display:inline-block;color:#ffd43b;font-size:11px;font-weight:900;letter-spacing:2.5px;text-transform:uppercase}
+.team-lead h3{font-size:32px;margin:10px 0}
+.team-lead p,.team-card p{color:#c7c9d4;line-height:1.7}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.team-card{background:#292c45;border:1px solid #ffffff20;border-radius:22px;overflow:hidden}
+.team-photo{width:100%;height:310px;object-fit:cover;display:block}
+.team-placeholder{height:310px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;background:linear-gradient(145deg,#087bc5,#292c45 65%,#ff4c54);color:#fff;text-align:center}
+.team-placeholder span{font-size:54px;font-weight:200;opacity:.85}
+.team-info{padding:22px}
+.team-info h3{margin:8px 0 4px;font-size:22px}
+.team-info .team-role{color:#ff777d}
+.insta-link{display:inline-block;margin-top:8px;padding:8px 13px;border:1px solid #ffd43b;border-radius:99px;color:#ffd43b;font-size:12px;font-weight:800}
+.insta-link:hover{background:#ffd43b;color:#1d2038}
+@media(max-width:850px){.team-lead{grid-template-columns:1fr}.team-lead img{height:360px}.team-grid{grid-template-columns:1fr}.team-photo,.team-placeholder{height:360px}}
+
+.portfolio-visual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
+.portfolio-visual{position:relative;display:block;min-height:360px;border-radius:25px;padding:12px;background:linear-gradient(135deg,#ffd43b,#087bc5 55%,#ff4c54);box-shadow:0 18px 40px #0005;transition:transform .25s}
+.portfolio-visual:hover{transform:translateY(-6px) rotate(-.4deg)}
+.portfolio-visual:before{content:"";position:absolute;inset:7px;border:1px solid #ffffffa8;border-radius:19px;pointer-events:none;z-index:2}
+.portfolio-visual img{width:100%;height:100%;min-height:336px;object-fit:cover;display:block;border-radius:17px;filter:brightness(.76)}
+.portfolio-visual .visual-caption{position:absolute;left:28px;right:28px;bottom:28px;z-index:3}
+.portfolio-visual .visual-caption small{font-size:11px;letter-spacing:2px;font-weight:900;color:#ffd43b;text-transform:uppercase}
+.portfolio-visual .visual-caption strong{display:block;font-size:29px;line-height:1.05;margin:7px 0}
+.portfolio-visual .visual-caption span{font-size:13px;color:#fff}
+.review-area{background:#292c45;border:1px solid #ffffff24;border-radius:25px;padding:30px;margin-top:28px}
+.review-top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.review-mark{display:flex;align-items:center;gap:12px}
+.google-g{font-size:36px;font-weight:900;background:white;border-radius:12px;padding:3px 11px;color:#4285f4}
+.review-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.review-card{background:#20233c;border:1px solid #ffffff1b;border-radius:18px;padding:20px}
+.review-stars{color:#ffd43b;letter-spacing:3px;font-size:17px}
+.review-card p{color:#c7c9d4;line-height:1.6;font-size:14px}
+.review-card strong{font-size:14px}
+.review-note{color:#aeb2c3;font-size:12px;line-height:1.6;margin-top:16px}
+@media(max-width:850px){.portfolio-visual-grid,.review-cards{grid-template-columns:1fr}.portfolio-visual{min-height:320px}.portfolio-visual img{min-height:296px}}
+
+.space-intro{display:grid;grid-template-columns:1fr .9fr;gap:32px;align-items:center;margin-top:25px}
+.space-highlight{border-radius:25px;overflow:hidden;border:5px solid #ffd43b;box-shadow:0 18px 42px #0006;transform:rotate(1deg)}
+.space-highlight img{display:block;width:100%;height:330px;object-fit:cover}
+.space-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:30px}
+.space-shot{position:relative;border:4px solid #087bc5;border-radius:18px;padding:5px;background:#ffd43b;overflow:hidden;box-shadow:0 12px 25px #0004}
+.space-shot:nth-child(2n){border-color:#ff4c54;transform:rotate(1deg)}
+.space-shot img{width:100%;height:190px;display:block;object-fit:cover;border-radius:10px}
+.space-shot figcaption{padding:9px 4px 5px;text-align:center;font-size:12px;font-weight:800;letter-spacing:.5px}
+.address-panel{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;background:#292c45;border:1px solid #ffffff24;border-radius:22px;padding:25px;margin-top:28px}
+.address-panel p{color:#d0d2df;line-height:1.6;margin:8px 0}
+.address-icon{font-size:35px;color:#ffd43b}
+@media(max-width:850px){.space-intro{grid-template-columns:1fr}.space-gallery{grid-template-columns:repeat(2,1fr)}.space-shot img{height:160px}.address-panel{grid-template-columns:1fr}}
+
+/* Destaque principal: coloque uma foto chamada destaque-fundo.jpg na mesma pasta do index.html */
+.slider{background-image:linear-gradient(90deg,rgba(29,32,56,.84),rgba(29,32,56,.30)),url('destaque-fundo.jpg');background-size:cover;background-position:center;background-repeat:no-repeat}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.why-card{background:#292c45;border:1px solid #ffffff22;border-radius:20px;padding:24px;position:relative;overflow:hidden}
+.why-card:before{content:"";position:absolute;top:0;left:0;width:54px;height:4px;background:#ff4c54}
+.why-number{font-size:13px;letter-spacing:2px;color:#ffd43b;font-weight:900}
+.why-card h3{margin:13px 0 8px}
+.why-card p{color:#c7c9d4;line-height:1.65;margin:0}
+.why-quote{margin-top:28px;padding:28px;border-radius:22px;background:linear-gradient(110deg,#087bc5,#292c45 75%);border:1px solid #ffffff22;font-size:clamp(20px,3vw,30px);font-weight:850;line-height:1.3}
+@media(max-width:850px){.why-grid{grid-template-columns:1fr}}
+</style><style id="adote-dark-artistic-palette">
+:root{
+ --navy:#1e2032;--coral:#ff4b55;--blue:#087bc5;--yellow:#ffd43b;
+ --white:#f7f4ef;--muted:#c5c9d8;--panel:#292c45;--line:#ffffff24;
+}
+html,body{background:#1e2032!important;color:#f7f4ef!important}
+body{
+ background-color:#1e2032!important;
+ background-image:
+ radial-gradient(ellipse at 8% 8%,rgba(8,123,197,.20),transparent 32%),
+ radial-gradient(ellipse at 92% 35%,rgba(255,75,85,.10),transparent 28%),
+ radial-gradient(ellipse at 75% 95%,rgba(255,212,59,.08),transparent 25%)!important;
+}
+header{background:rgba(30,32,50,.94)!important;border-bottom:1px solid rgba(255,255,255,.12)!important;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+.navlinks a:not(.btn){color:#f7f4ef!important}
+.navlinks a:not(.btn):hover{color:#ffd43b!important}
+.page-hero{
+ background:linear-gradient(115deg,#20243a 0%,#202d48 55%,#29253d 100%)!important;
+ border-bottom:1px solid #ffffff18!important;
+ position:relative;overflow:hidden
+}
+.page-hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #087bc555;border-radius:50%;right:-110px;top:-180px;box-shadow:0 0 0 24px #ff4b5509,0 0 0 48px #ffd43b08;pointer-events:none}
+.page-hero h1,h1,h2,h3{color:#f7f4ef}
+.page-hero .breadcrumb,.breadcrumb{color:#b8c4d8}
+.lead,.slider p{color:#cbd2e2!important}
+.eyebrow{color:#ffd43b!important}
+.card,.contactcard,.review-area,.review-card,.team-card,.beth-copy,.program-placeholder,.program-value,.turma-card,.workshop-turma,.workshop-single-card,.workshop-values,.workshop-feature{
+ background:linear-gradient(145deg,#2c304b,#25283f)!important;color:#f7f4ef!important;border-color:#ffffff20!important;
+ box-shadow:0 14px 34px #0003
+}
+.card p,.contactcard p,.review-card p,.team-lead p,.team-card p,.program-placeholder p,.program-placeholder li,.program-value p,.workshop-coming-description,.workshop-copy>p:last-child{color:#c5c9d8!important}
+.course-feature,.show-item,.workshop-coming-card{background:linear-gradient(145deg,#2c304b,#25283f)!important;color:#f7f4ef!important;border-color:#ffffff20!important}
+.show-title,.course-feature h2,.turma-card h3,.workshop-single-content h2{color:#f7f4ef!important}
+.show-year-title,.course-kicker,.course-meta span:last-child,.turma-number,.workshop-value-area h3{color:#ffd43b!important}
+.show-detail,.workshop-values-content,.value-placeholder,.workshop-info-grid,.workshop-value-grid div{background:#20243a!important;color:#f7f4ef!important;border-color:#ffffff20!important}
+.show-detail,.value-placeholder p,.workshop-info-grid strong,.workshop-value-grid strong{color:#cbd2e2!important}
+.show-thumb{border-color:#087bc5!important}
+.formbox{background:#f7f4ef!important;color:#1e2032!important}
+.formbox h3,.formbox label{color:#1e2032!important}
+.formbox input,.formbox select,.formbox textarea{background:#fff!important;color:#1e2032!important}
+.contract{background:#e9eaf0!important;color:#34384b!important}
+footer,.page-footer{background:#191b2b!important;color:#bfc5d5!important;border-color:#ffffff18!important}
+.slider{
+ background-color:#20243a!important;
+ background-image:
+ linear-gradient(105deg,rgba(30,32,50,.94),rgba(30,45,72,.68) 60%,rgba(30,32,50,.40)),
+ radial-gradient(circle at 80% 20%,rgba(8,123,197,.38),transparent 35%),
+ radial-gradient(circle at 12% 88%,rgba(255,75,85,.20),transparent 28%)!important;
+ background-size:cover!important;background-position:center!important
+}
+.slider:after{background:linear-gradient(90deg,#1e2032b8,#1e203240 75%)!important}
+.slidecontent{color:#f7f4ef!important}
+.stat{color:#087bc5!important}
+.featureart{background:linear-gradient(140deg,#087bc5,#ff4b55 65%,#ffd43b)!important;color:#fff!important}
+.portfolio-card{background:linear-gradient(145deg,#087bc5,#25283f 65%,#ff4b55)!important}
+.portalarea{background:linear-gradient(120deg,#ffd43b,#f0b83d)!important;color:#1e2032!important}
+.band{background:#242740!important;border-color:#ffffff18!important}
+.course-tabs a{background:#292c45!important;color:#ffd43b!important;border-color:#ffffff30!important}
+.course-tabs a:hover,.course-tabs a.active{background:#ffd43b!important;color:#1e2032!important}
+.course-status.open,.coming-status{background:#ffd43b!important;color:#1e2032!important}
+.course-status.soldout{background:#454960!important;color:#f0f1f6!important}
+.turma-info,.workshop-quick-info{color:#d8dbea!important;border-color:#ffffff20!important}
+.turma-info b,.workshop-quick-info b{color:#ffd43b!important}
+.mini-btn.outline{color:#70bdf0!important;border-color:#087bc5!important}
+.workshop-photo-placeholder{background:linear-gradient(145deg,#087bc5,#20243a 60%,#ff4b55)!important}
+.workshop-photo-alt{background:linear-gradient(145deg,#ff4b55,#20243a 60%,#ffd43b)!important}
+.workshop-bottom-note{background:linear-gradient(115deg,#087bc5,#292c45 65%,#ff4b55)!important;color:#fff!important}
+.workshop-bottom-note p{color:#f0f1f6!important}
+.workshop-tabs .workshop-tab{background:#292c45!important;color:#ffd43b!important;border-color:#ffffff30!important}
+.workshop-tabs .workshop-tab.active{background:#ffd43b!important;color:#1e2032!important}
+.address-panel{background:#292c45!important;color:#f7f4ef!important}
+.address-panel p{color:#c5c9d8!important}
+.team-lead{background:linear-gradient(120deg,#292c45,#20243a)!important;color:#f7f4ef!important;border-color:#ffffff22!important}
+.team-role{color:#ffd43b!important}
+.team-info h3{color:#f7f4ef!important}
+.show-actions summary{border:0}
+.show-news summary{background:#ff4b55!important;color:#fff!important}
+.show-gallery summary{background:#087bc5!important;color:#fff!important}
+.insta-link{border-color:#ffd43b!important;color:#ffd43b!important}
+.insta-link:hover{background:#ffd43b!important;color:#1e2032!important}
+.float{background:#087bc5!important;color:white!important}
+.btn{background:#ff4b55!important;color:#fff!important}
+.btn.blue{background:#087bc5!important;color:#fff!important}
+.btn.yellow{background:#ffd43b!important;color:#1e2032!important}
+.workshop-signup{background:#ff4b55!important;color:#fff!important}
+a{transition:color .2s ease,background .2s ease}
+@media(max-width:850px){.navlinks a:not(.btn){color:#f7f4ef!important}}
+</style><style id="adote-anniversary-art">
+:root{--navy:#080f2d;--blue:#087bc5;--coral:#ff454f;--yellow:#ffd43b;--white:#f7f5f2;--muted:#cbd2e2;--panel:#171f3d;--line:#ffffff24}
+html,body{background:#080f2d!important;color:#f7f5f2!important}
+body{background-image:radial-gradient(ellipse at 50% 0%,#10265a 0%,#080f2d 58%)!important}
+header{background:rgba(8,15,45,.96)!important;border-bottom:1px solid #ffffff20!important}
+.nav{min-height:88px}
+.logo{width:220px!important;max-height:72px!important;height:auto!important;object-fit:contain}
+.navlinks a:not(.btn){color:#f7f5f2!important}
+.navlinks a:not(.btn):hover{color:#ffd43b!important}
+.slider{background-color:#080f2d!important;background-image:linear-gradient(90deg,rgba(8,15,45,.28),rgba(8,15,45,.08)),url('fundo-abstrato-adote.png')!important;background-size:cover!important;background-position:center!important;border:1px solid #ffffff18;box-shadow:0 22px 55px #0005}
+.slider:after{background:linear-gradient(90deg,rgba(8,15,45,.72),rgba(8,15,45,.16) 85%)!important}
+.page-hero{position:relative;overflow:hidden;background-color:#0a1535!important;background-image:linear-gradient(100deg,rgba(8,15,45,.88),rgba(8,15,45,.55)),url('fundo-abstrato-adote.png')!important;background-size:cover!important;background-position:center 48%!important;border-bottom:1px solid #ffffff20!important}
+.page-hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 60%,rgba(8,123,197,.12)),radial-gradient(circle at 88% 20%,rgba(255,212,59,.12),transparent 20%)}
+.page-hero .wrap{position:relative;z-index:1}
+h1,h2,h3,.slidecontent{color:#f7f5f2!important}
+p,.lead,.slider p{color:#cbd2e2}
+.eyebrow,.course-kicker,.turma-number{color:#ffd43b!important}
+a{color:#70bdf0}
+a:hover{color:#ffd43b}
+.card,.contactcard,.review-area,.review-card,.team-card,.beth-copy,.program-placeholder,.program-value,.turma-card,.workshop-turma,.workshop-single-card,.workshop-values,.workshop-feature,.course-feature,.show-item,.workshop-coming-card{background:linear-gradient(145deg,#1b2547,#111a36)!important;color:#f7f5f2!important;border-color:#ffffff20!important;box-shadow:0 16px 38px #0004}
+.card p,.contactcard p,.review-card p,.team-card p,.program-placeholder p,.program-placeholder li,.program-value p,.workshop-coming-description{color:#cbd2e2!important}
+.show-detail,.value-placeholder,.workshop-info-grid,.workshop-value-grid div,.workshop-values-content{background:#0d1734!important;color:#f7f5f2!important;border-color:#ffffff20!important}
+.show-title,.course-feature h2,.workshop-single-content h2{color:#fff!important}
+.formbox{background:#f7f5f2!important;color:#111a36!important}
+.formbox h3,.formbox label{color:#111a36!important}
+.formbox input,.formbox select,.formbox textarea{background:#fff!important;color:#111a36!important}
+.contract{background:#e8ebf3!important;color:#30384d!important}
+footer,.page-footer{background:#060b20!important;color:#cbd2e2!important;border-top:1px solid #ffffff20!important}
+.btn{background:#ff454f!important;color:#fff!important}
+.btn.blue{background:#087bc5!important;color:#fff!important}
+.btn.yellow{background:#ffd43b!important;color:#101832!important}
+.course-tabs a,.workshop-tabs .workshop-tab{background:#182342!important;color:#ffd43b!important;border-color:#ffffff30!important}
+.course-tabs a:hover,.workshop-tabs .workshop-tab.active{background:#ffd43b!important;color:#101832!important}
+.course-status.open,.coming-status{background:#ffd43b!important;color:#101832!important}
+.course-status.soldout{background:#3a4565!important;color:#fff!important}
+.mini-btn.outline{color:#70bdf0!important;border-color:#087bc5!important}
+.mini-btn.filled,.workshop-signup{background:#ff454f!important;color:#fff!important}
+.workshop-photo-placeholder{background-image:url('fundo-abstrato-adote.png')!important;background-size:cover!important;background-position:center!important}
+.workshop-bottom-note{background:linear-gradient(115deg,#087bc5,#101a3a 62%,#ff454f)!important}
+.featureart,.portfolio-card{background:linear-gradient(135deg,#087bc5,#101a3a 60%,#ff454f)!important}
+.band{background:#111a36!important;border-color:#ffffff18!important}
+@media(max-width:850px){.nav{flex-wrap:wrap}.logo{width:175px!important;max-height:58px!important}.navlinks{gap:12px}}
+@media(max-width:560px){.logo{width:150px!important;max-height:50px!important}.slider{padding:28px!important;background-position:center!important}}
+</style><style id="adote-hero-photo-slides">
+.slider{isolation:isolate;overflow:hidden;background-image:none!important;background-color:#080f2d!important}
+.slider-photo-background{position:absolute;inset:0;z-index:0;background-image:url('hero-adote-01.jpg');background-size:cover;background-position:center 42%;opacity:1;transform:scale(1.015);transition:opacity .55s ease,background-image .3s ease}
+.slider:after{z-index:1!important;background:linear-gradient(90deg,rgba(5,11,32,.88) 0%,rgba(5,11,32,.65) 48%,rgba(5,11,32,.24) 100%)!important}
+.slidecontent{z-index:2!important}
+@media(max-width:700px){.slider-photo-background{background-position:center center}.slider:after{background:linear-gradient(90deg,rgba(5,11,32,.72),rgba(5,11,32,.45))!important}}
+</style><style id="adote-hero-rotating-access">
+.hero-slide-cta{display:inline-flex!important;margin-top:20px;padding:15px 23px!important;font-size:12px!important;font-weight:950!important;letter-spacing:1px!important;border-radius:999px!important;box-shadow:0 8px 25px #0005}
+.controls{margin-top:20px}
+.slider-photo-background{transition:background-image .5s ease,opacity .4s ease}
+</style></head><body>
+<header><nav class="nav"><a href="#inicio"><img class="logo" src="logo-adote-25-anos-topo.jpg" alt="Logo ADOTE"></a><div class="navlinks"><a href="#escola">Nossa história</a><a href="#beth" class="hide">Beth Terras</a><a href="#porque-teatro" class="hide">Por que teatro?</a><a href="#nosso-espaco">Nosso espaço</a><a href="#equipe" class="hide">Equipe</a><a href="portfolio.html">Portfólio</a><a href="#depoimentos" class="hide">Depoimentos</a><a href="cursos.html">Cursos</a><a href="programacao.html">Programação</a><a href="cursos.html#inscricao">Inscreva-se</a><a class="btn yellow" href="#portal">Portal do aluno ↗</a></div></nav></header>
+<main id="inicio">
+<section class="hero wrap"><div class="slider"><div class="slider-photo-background" id="sliderPhotoBackground" aria-hidden="true"></div><div class="slidecontent"><span class="eyebrow" id="tag">FORMAÇÃO CONTÍNUA · ADOTE</span><h1 id="headline">Cursos regulares para todas as fases.</h1><p id="sub">Cursos semestrais e anuais para crianças, jovens e adultos. Encontre sua turma e venha viver o teatro.</p><a class="btn hero-slide-cta" id="heroCta" href="cursos.html">CONHEÇA OS CURSOS ↗</a><div class="controls" aria-label="Acessos"><button class="dot active" aria-label="Cursos regulares" onclick="showSlide(0)"></button><button class="dot" aria-label="Oficinas e workshops" onclick="showSlide(1)"></button><button class="dot" aria-label="Programação de eventos e espetáculos" onclick="showSlide(2)"></button></div></div></div></section>
+<section class="section wrap" id="escola">
+<span class="eyebrow">Nossa história · desde 2002</span>
+<div class="feature" style="margin-top:18px">
+<div><h2>Uma história feita <span class="coral">de arte, encontros</span> e transformação.</h2>
+<p class="lead">Fundada em 2002, em Campo Grande (MS), a <strong>ADOTE – Escola e Companhia Teatral Ator Domingos Terras</strong> nasceu do amor pelo teatro, pela arte e pela transformação que a cultura é capaz de promover. Seu nome é uma homenagem a Domingos Terras, avô de sua fundadora, Beth Terras, cuja trajetória e paixão pelas artes cênicas inspiraram a criação de um espaço dedicado à formação, à expressão e à criação artística.</p></div>
+<img class="history-photo" src="teatro-adote.jpg" alt="Comunidade artística reunida no teatro, em uma apresentação da ADOTE">
+</div>
+<div class="grid">
+<div class="card"><div class="stat">2002</div><h3>O começo de tudo</h3><p>Uma escola nascida em Campo Grande, movida pelo amor ao teatro e à formação artística.</p></div>
+<div class="card"><div class="stat">25+</div><h3>Espetáculos</h3><p>Uma trajetória com mais de 25 espetáculos, festivais, premiações e muitas histórias que passaram pelo palco.</p></div>
+<div class="card"><div class="stat">∞</div><h3>Possibilidades</h3><p>Um espaço de encontro, aprendizado, inclusão, criatividade e desenvolvimento humano.</p></div>
+</div>
+<p class="lead" style="margin-top:30px">Hoje, a ADOTE segue comprometida com a formação teatral de crianças, adolescentes, jovens e adultos, por meio de cursos, oficinas, montagens, projetos culturais e festivais, reafirmando o teatro como ferramenta de transformação, expressão e construção de possibilidades.</p>
+</section>
+<section class="section band" id="porque-teatro">
+<div class="wrap">
+<span class="eyebrow">Muito além do palco</span>
+<h2>Por que fazer <span class="coral">teatro?</span></h2>
+<p class="lead">O teatro é um espaço para descobrir possibilidades, experimentar, criar e se expressar. Cada aula é uma oportunidade de aprender sobre a cena e também sobre si mesmo.</p>
+<div class="why-grid">
+<article class="why-card"><span class="why-number">01 · EXPRESSÃO</span><h3>Descubra sua voz</h3><p>Explore formas de se comunicar, expressar ideias, emoções e contar histórias com o corpo e a voz.</p></article>
+<article class="why-card"><span class="why-number">02 · CONFIANÇA</span><h3>Ganhe confiança</h3><p>Experimente novos desafios, enfrente a timidez no seu tempo e desenvolva segurança para se colocar no mundo.</p></article>
+<article class="why-card"><span class="why-number">03 · CRIATIVIDADE</span><h3>Imagine e crie</h3><p>Exercite a imaginação, a improvisação e a capacidade de construir personagens e universos.</p></article>
+<article class="why-card"><span class="why-number">04 · CONVIVÊNCIA</span><h3>Aprenda em grupo</h3><p>Compartilhe processos, escute diferentes perspectivas e descubra a força da criação coletiva.</p></article>
+<article class="why-card"><span class="why-number">05 · DESENVOLVIMENTO</span><h3>Experimente possibilidades</h3><p>Desenvolva atenção, presença, escuta, concentração e disponibilidade para aprender fazendo.</p></article>
+<article class="why-card"><span class="why-number">06 · ARTE</span><h3>Viva a experiência teatral</h3><p>Conheça a linguagem do teatro, participe de processos criativos e descubra a emoção de estar em cena.</p></article>
+</div>
+<div class="why-quote">“Fazer teatro é descobrir que existem muitas maneiras de contar uma história — inclusive a sua.”</div>
+<div style="margin-top:25px"><a class="btn yellow" href="cursos.html">Conheça nossos cursos</a></div>
+</div></section>
+<section class="section band" id="beth">
+<div class="wrap beth-section">
+<img class="beth-photo" src="beth-terras.webp" alt="Retrato de Beth Terras">
+<div class="beth-copy"><span class="eyebrow">In memoriam · Fundadora da ADOTE</span>
+<h2 style="margin-top:14px">Beth <span class="coral">Terras</span></h2>
+<p class="lead">Atriz, diretora e educadora, Beth Terras dedicou mais de 40 anos de sua vida às artes cênicas, deixando uma contribuição significativa para o teatro e para a formação artística em Mato Grosso do Sul. Fundadora da ADOTE, construiu uma trajetória marcada pela dedicação, sensibilidade, coragem e amor pelo palco.</p>
+<p class="lead">Seu legado permanece vivo em cada aluno, espetáculo, projeto e história construída dentro e fora de cena. A ADOTE continua, carregando sua essência, sua paixão e o compromisso de manter o teatro vivo para as próximas gerações.</p>
+<blockquote>“A história continua em cada pessoa que encontra no teatro um lugar para florescer.”</blockquote>
+</div>
+</div>
+</section>
+
+<section class="section band" id="nosso-espaco">
+<div class="wrap">
+<span class="eyebrow">Conheça a nossa casa</span>
+<h2>Nosso <span class="coral">espaço</span></h2>
+<div class="space-intro">
+<div><p class="lead">A ADOTE é feita de encontros, descobertas e histórias que ganham vida. Nosso espaço foi pensado para acolher alunos, artistas e famílias em um ambiente dedicado à formação teatral, à criação e à convivência.</p>
+<p class="lead">Conheça um pouco da nossa estrutura: fachada, salas de aula, ambientes de convivência e detalhes que fazem parte do dia a dia da escola.</p></div>
+<div class="space-highlight"><img src="espaco-fachada-1.jpg" alt="Fachada da ADOTE Escola e Companhia de Teatro"></div>
+</div>
+<div class="space-gallery">
+<figure class="space-shot"><img src="espaco-fachada-2.jpg" alt="Entrada e fachada da ADOTE"><figcaption>Entrada da escola</figcaption></figure>
+<figure class="space-shot"><img src="espaco-hall.jpg" alt="Hall e espaço de convivência com troféus"><figcaption>Hall e memórias</figcaption></figure>
+<figure class="space-shot"><img src="espaco-camarim.jpg" alt="Espaço de preparação e camarim"><figcaption>Espaço de preparação</figcaption></figure>
+<figure class="space-shot"><img src="espaco-sala.jpg" alt="Sala de aula e atividades teatrais"><figcaption>Sala de atividades</figcaption></figure>
+<figure class="space-shot"><img src="espaco-homenagem.jpg" alt="Homenagem a Beth Terras e memória da escola"><figcaption>Memória ADOTE</figcaption></figure>
+<figure class="space-shot"><img src="espaco-sala-ampla.jpg" alt="Ambiente amplo para atividades e encontros"><figcaption>Ambiente multiuso</figcaption></figure>
+<figure class="space-shot"><img src="espaco-evento.jpg" alt="Encontro e atividade na ADOTE"><figcaption>Encontros e eventos</figcaption></figure>
+<figure class="space-shot"><img src="espaco-premios.jpg" alt="Prêmios e reconhecimentos da ADOTE"><figcaption>Conquistas e trajetória</figcaption></figure>
+</div>
+<div class="address-panel">
+<div><span class="eyebrow">Venha nos visitar</span><h3 style="margin:8px 0">ADOTE — Escola e Companhia Teatral Ator Domingos Terras</h3>
+<p><strong>Rua Dr. Bezerra de Menezes, 933 — Vila Planalto</strong><br>Campo Grande — MS, 79009-130</p>
+<p>Será um prazer receber você para conhecer a escola e saber mais sobre nossas atividades.</p></div>
+<a class="btn yellow" href="https://www.google.com/maps/search/?api=1&query=R.+Dr.+Bezerra+de+Menezes%2C+933+-+Vila+Planalto%2C+Campo+Grande+-+MS%2C+79009-130" target="_blank" rel="noopener">Ver rota no Google Maps ↗</a>
+</div>
+</div></section>
+<section class="section wrap" id="equipe">
+<span class="eyebrow">Quem faz a ADOTE acontecer</span>
+<h2>Nossa <span class="coral">equipe</span></h2>
+<p class="lead">Pessoas que compartilham conhecimento, criatividade e paixão pelo teatro. Conheça quem está junto nessa história.</p>
+<div class="team-lead">
+<img src="direcao-adote.jpg" alt="Retrato da direção da escola">
+<div>
+<span class="team-role">Direção da escola</span>
+<h3>Daniel Smidt</h3>
+<p>À frente da ADOTE, conduz a escola e a companhia teatral, acompanhando os projetos artísticos, pedagógicos e a continuidade de uma história construída com amor ao teatro.</p>
+<a class="insta-link" href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+<p class="placeholder">Substitua o link pelo Instagram da direção. A foto e o texto podem ser atualizados.</p>
+</div>
+</div>
+<div class="team-grid">
+<article class="team-card">
+<img class="team-photo" src="giovanna-zottino.jfif" alt="Retrato de Giovanna Zottino">
+<div class="team-info"><span class="team-role">Equipe pedagógica</span><h3>Giovanna Zottino</h3><p>Espaço reservado para apresentar a trajetória, a experiência e o trabalho de Giovanna na ADOTE.</p><a class="insta-link" href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><p class="placeholder">Adicionar o Instagram e a biografia.</p></div>
+</article>
+<article class="team-card">
+<img class="team-photo" src="kiohara.jfif" alt="Retrato de Kiohara">
+<div class="team-info"><span class="team-role">Equipe pedagógica</span><h3>Kiohara</h3><p>Espaço reservado para apresentar a trajetória, a experiência e o trabalho de Kiohara na ADOTE.</p><a class="insta-link" href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><p class="placeholder">Adicionar o Instagram e a biografia.</p></div>
+</article>
+<article class="team-card">
+<div class="team-placeholder"><span>+</span><strong>FOTO DO(A) PROFESSOR(A)</strong><small>Espaço reservado</small></div>
+<div class="team-info"><span class="team-role">Equipe pedagógica</span><h3>Nome do(a) professor(a)</h3><p>Escreva aqui uma breve apresentação, trajetória e área de atuação na ADOTE.</p><a class="insta-link" href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><p class="placeholder">Adicionar foto, nome, biografia e Instagram.</p></div>
+</article>
+</div>
+</section>
+<section class="section band" id="portfolio"><div class="wrap"><span class="eyebrow">Memória · criação · palco</span><h2>Nosso <span class="coral">portfólio</span></h2><p class="lead">Espetáculos, festivais, processos criativos e momentos que fazem parte da história da ADOTE.</p><div class="portfolio-visual-grid">
+<a class="portfolio-visual" href="#galeria-espetaculos"><img src="teatro-adote.jpg" alt="Elenco e comunidade reunidos no teatro"><div class="visual-caption"><small>Montagens · elenco · cena</small><strong>Espetáculos</strong><span>Clique para conhecer nossas produções ↗</span></div></a>
+<a class="portfolio-visual" href="#galeria-festivais"><img src="teatro-adote.jpg" alt="Artistas e público em encontro teatral"><div class="visual-caption"><small>Encontros · premiações · arte</small><strong>Festivais</strong><span>Clique para ver nossa trajetória ↗</span></div></a>
+<a class="portfolio-visual" href="cursos.html"><img src="giovanna-zottino.jfif" alt="Retrato de integrante da equipe de teatro"><div class="visual-caption"><small>Formação · prática · criação</small><strong>Aulas & cursos</strong><span>Clique para conhecer as turmas ↗</span></div></a>
+</div>
+<div id="galeria-espetaculos" class="card" style="margin-top:24px"><span class="eyebrow">Nosso palco</span><h3>Espetáculos da ADOTE</h3><p>Em breve: galeria de fotos, vídeos, fichas técnicas e histórias de cada montagem. Você poderá adicionar um álbum para cada espetáculo.</p></div>
+<div id="galeria-festivais" class="card" style="margin-top:16px"><span class="eyebrow">Nossa caminhada</span><h3>Festivais & eventos</h3><p>Em breve: registros de participações, encontros, premiações e projetos culturais.</p></div></div></section>
+<section class="section wrap" id="depoimentos">
+<span class="eyebrow">Quem vive o teatro conta</span>
+<h2>Depoimentos e avaliações <span class="coral">dos nossos alunos</span></h2>
+<p class="lead">A experiência de quem faz parte da ADOTE também conta nossa história. Consulte as avaliações públicas e compartilhe sua experiência.</p>
+<div class="review-area">
+<div class="review-top"><div class="review-mark"><span class="google-g">G</span><div><strong style="font-size:20px">Avaliações no Google</strong><div style="color:#c7c9d4;font-size:13px">Opiniões de alunos e famílias</div></div></div>
+<a class="btn yellow" href="https://www.google.com/maps/search/?api=1&query=ADOTE+Escola+e+Companhia+Teatral+Ator+Domingos+Terras+Campo+Grande+MS" target="_blank" rel="noopener">Ver ADOTE no Google ↗</a></div>
+<div class="review-cards">
+<div class="review-card"><div class="review-stars">★★★★★</div><strong>Seu depoimento pode aparecer aqui</strong><p>Espaço reservado para uma avaliação real publicada por aluno ou familiar.</p></div>
+<div class="review-card"><div class="review-stars">★★★★★</div><strong>Histórias que inspiram</strong><p>Adicione aqui um comentário autorizado de alguém que viveu a experiência ADOTE.</p></div>
+<div class="review-card"><div class="review-stars">★★★★★</div><strong>A voz da nossa comunidade</strong><p>Este espaço pode destacar outra avaliação real, com o nome público do autor.</p></div>
+</div>
+<p class="review-note">As avaliações ainda não estão sincronizadas automaticamente. Para mostrar avaliações reais do Google nesta área, envie o link do Perfil da Empresa/Google Maps da ADOTE ou os links individuais das avaliações. Assim podemos inserir os comentários verdadeiros, com identificação e acesso à fonte. Não inventamos depoimentos.</p>
+</div></section>
+<section class="section wrap" id="portal"><div class="portalarea"><span class="eyebrow" style="color:#1d2038">Área exclusiva</span><h2>Portal Virtual do Aluno</h2><p>Acesse sua área virtual para consultar informações, frequência, documentos e pagamentos.</p><a class="btn blue" href="https://SEU-LINK-DO-PORTAL-AQUI" target="_blank" rel="noopener">Acessar portal ↗</a><div class="placeholder" style="color:#3c3d4a">Importante: substitua o link acima pelo endereço real do portal de alunos.</div></div></section>
+<section class="section wrap" id="contato"><span class="eyebrow">Fale com a gente</span><h2>Vamos <span class="coral">conversar?</span></h2><p class="lead">Dúvidas sobre cursos, horários, inscrições ou atividades? Entre em contato.</p><div class="contactgrid"><div class="contactcard"><h3>WhatsApp</h3><p>Atendimento e informações sobre cursos e inscrições.</p><a class="btn blue" href="https://wa.me/SEUNUMERO" target="_blank" rel="noopener">Conversar</a><div class="placeholder">Substitua pelo número oficial.</div></div><div class="contactcard"><h3>Instagram</h3><p>Acompanhe espetáculos, novidades, oficinas e eventos.</p><a class="btn" href="https://instagram.com/" target="_blank" rel="noopener">Acompanhar</a><div class="placeholder">Substitua pelo Instagram da ADOTE.</div></div><div class="contactcard"><h3>Campo Grande/MS</h3><p>ADOTE — Escola e Companhia Teatral Ator Domingos Terras.</p></div></div></section></main>
+<footer>ADOTE · Escola e Companhia Teatral Ator Domingos Terras · 2002–2026</footer>
+<script>
+const slides=[
+['FORMAÇÃO CONTÍNUA · ADOTE','Cursos regulares para todas as fases.','Cursos semestrais e anuais para crianças, jovens e adultos. Encontre sua turma e venha viver o teatro.','cursos.html','CONHEÇA OS CURSOS ↗','hero-adote-01.jpg'],
+['EXPERIÊNCIAS ESPECIAIS · ADOTE','Oficinas e workshops para experimentar.','Encontros temporários, práticas intensivas e experiências com artistas convidados.','workshops.html','CONFIRA OFICINAS E WORKSHOPS ↗','hero-adote-02.jpg'],
+['AGENDA CULTURAL · ADOTE','Confira nossa programação.','Acompanhe os próximos espetáculos e eventos da ADOTE e venha viver a arte com a gente.','programacao.html','CONFIRA A PROGRAMAÇÃO ↗','hero-adote-03.jpg']
+];let current=0;
+function showSlide(n){
+ current=n;
+ document.getElementById('tag').textContent=slides[n][0];
+ document.getElementById('headline').textContent=slides[n][1];
+ document.getElementById('sub').textContent=slides[n][2];
+ var cta=document.getElementById('heroCta');
+ cta.href=slides[n][3];cta.textContent=slides[n][4];
+ document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===n));
+ var photo=document.getElementById('sliderPhotoBackground');
+ if(photo){photo.style.backgroundImage="url('"+slides[n][5]+"')";}
+}
+setInterval(()=>showSlide((current+1)%slides.length),7000);
+</script></body></html>

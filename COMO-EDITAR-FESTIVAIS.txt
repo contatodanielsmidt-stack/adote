@@ -1,0 +1,17 @@
+COMO EDITAR A LINHA DO TEMPO DE FESTIVAIS – ADOTE
+
+1. Abra o arquivo festivais.html em um editor de texto.
+2. Cada ano aparece em um bloco <section class="show-year">.
+3. Cada festival aparece em um bloco <article class="show-item">.
+4. Para trocar o espaço reservado por uma foto, substitua:
+   <div class="show-thumb">ADICIONE<br>FOTO</div>
+   por:
+   <div class="show-thumb"><img src="NOME-DA-FOTO.jpg" alt="Nome do festival"></div>
+   Coloque a foto na mesma pasta do arquivo festivais.html.
+5. Para acrescentar outro festival, copie um bloco <article class="show-item">...</article>
+   e cole dentro do ano correspondente.
+6. Para acrescentar um ano, copie uma <section class="show-year">...</section>,
+   altere o ano e inclua os festivais.
+
+Os botões “Ver notícia +” e “Galeria de fotos +” abrem áreas editáveis de conteúdo.
+Substitua os textos de orientação pelos links, textos ou imagens reais.

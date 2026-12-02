@@ -1,0 +1,15 @@
+ADOTE — EDIÇÃO DA PÁGINA DE ESPETÁCULOS
+
+A página espetaculos.html contém os espetáculos enviados, organizados por ano, do mais recente ao mais antigo.
+
+CADA CARTÃO:
+- Foto pequena à esquerda: substitua o bloco <div class="show-thumb">FOTO DO ESPETÁCULO</div> por uma imagem:
+  <div class="show-thumb"><img src="nome-da-foto.jpg" alt="Nome do espetáculo"></div>
+  Coloque o arquivo de imagem na pasta do site.
+- "Ver notícia": abra o <details class="show-news"> e substitua o texto de exemplo por sinopse, notícia, ficha técnica e link.
+- "Galeria de fotos": substitua os espaços Foto 1, Foto 2 e Foto 3 por imagens reais.
+
+ADICIONAR MAIS ESPETÁCULOS:
+- Para incluir outra montagem em um ano existente, copie um bloco completo <article class="show-item">...</article> e cole antes do aviso "ADICIONAR OUTRO ESPETÁCULO NESTE ANO".
+- Para incluir um ano que ainda não aparece, copie uma seção completa <section class="show-year">...</section>, altere o ano no título e no id, e coloque na posição cronológica correta.
+- Não é necessário criar uma página separada para cada espetáculo; os botões abrem notícia e galeria dentro da linha do tempo.
